@@ -1,7 +1,5 @@
-<p align="center"><img src="assets/header.svg" alt="Ahmad Muzanni, Data Science · Computer Vision · NLP" width="100%"></p>
-
 <p align="center">
-  <a href="https://muzanni23.github.io/"><img src="assets/preview.png" alt="Buka portofolio 3D interaktif" width="80%"></a><br>
+  <a href="https://muzanni23.github.io/"><img src="assets/overview.webp" alt="Ahmad Muzanni: ASN, Data Scientist, Riset dan Publikasi. Klik untuk membuka portofolio 3D" width="100%"></a><br>
   <b><a href="https://muzanni23.github.io/">Buka portofolio 3D interaktif →</a></b>
 </p>
 
